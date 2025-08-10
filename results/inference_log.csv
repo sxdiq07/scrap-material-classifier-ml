@@ -1,0 +1,21 @@
+timestamp,image_path,pred_label,confidence,low_confidence_flag
+2025-08-10 20:23:59,data\sample_frames_20\clothes_1005.jpg,clothes,0.994410,0
+2025-08-10 20:24:00,data\sample_frames_20\clothes_1009.jpg,clothes,0.967342,0
+2025-08-10 20:24:00,data\sample_frames_20\clothes_1010.jpg,clothes,0.997550,0
+2025-08-10 20:24:00,data\sample_frames_20\clothes_1015.jpg,clothes,0.988185,0
+2025-08-10 20:24:01,data\sample_frames_20\clothes_1020.jpg,clothes,0.999965,0
+2025-08-10 20:24:01,data\sample_frames_20\clothes_1037.jpg,clothes,0.832189,0
+2025-08-10 20:24:01,data\sample_frames_20\clothes_1040.jpg,clothes,0.999893,0
+2025-08-10 20:24:02,data\sample_frames_20\clothes_1044.jpg,clothes,0.997955,0
+2025-08-10 20:24:02,data\sample_frames_20\clothes_1053.jpg,clothes,0.999893,0
+2025-08-10 20:24:02,data\sample_frames_20\clothes_1055.jpg,clothes,0.999693,0
+2025-08-10 20:24:03,data\sample_frames_20\clothes_1057.jpg,clothes,0.991206,0
+2025-08-10 20:24:03,data\sample_frames_20\clothes_106.jpg,clothes,0.999961,0
+2025-08-10 20:24:04,data\sample_frames_20\clothes_1064.jpg,clothes,0.991340,0
+2025-08-10 20:24:04,data\sample_frames_20\clothes_1066.jpg,clothes,0.999310,0
+2025-08-10 20:24:04,data\sample_frames_20\clothes_1070.jpg,clothes,0.994473,0
+2025-08-10 20:24:05,data\sample_frames_20\clothes_1078.jpg,clothes,0.999991,0
+2025-08-10 20:24:05,data\sample_frames_20\clothes_1081.jpg,clothes,0.999713,0
+2025-08-10 20:24:05,data\sample_frames_20\clothes_1084.jpg,clothes,0.944609,0
+2025-08-10 20:24:06,data\sample_frames_20\clothes_1085.jpg,clothes,0.999960,0
+2025-08-10 20:24:06,data\sample_frames_20\clothes_1088.jpg,plastic,0.510327,1
